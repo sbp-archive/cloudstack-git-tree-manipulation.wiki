@@ -29,7 +29,7 @@ The pull request is reviewed accordingly, and if accepted it needs to be merged 
 
 Before the pull request is merged, the remotes and respective branches look like this:
 
-[[/images/scenario/pull-request/to-master/fork-pr1.png]]
+[[/images/scenario/pull-request/to-master/fork-pr1.pn]]
 
 Then a ACS committer does the merge of the pull request branch into his local master branch (local master is a local copy of upstream/master).
 
