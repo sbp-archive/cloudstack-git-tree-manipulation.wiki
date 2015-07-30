@@ -24,6 +24,8 @@ Initially, master on upstream (and origin, btw) has 3 commits, and looks like th
 
 [[/images/scenario/pull-request/to-master/upstream-master-initial.png]]
 
+([Initial upstream/master](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/commits/scenario/pull-request/to-master-remotes/upstream-branches/master))
+
 Someone forks origin, makes changes in their fork and opens a pull request from their fork to master on origin in GitHub.
 The pull request is reviewed accordingly, and if accepted it needs to be merged to upstream (origin will be automatically updated because it mirrors upstream).
 
@@ -31,10 +33,15 @@ Before the pull request is merged, the remotes and respective branches look like
 
 [[/images/scenario/pull-request/to-master/fork-pr1.png]]
 
+([Pull Request](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/pull/1))
+([Pull request branch](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/commits/scenario/pull-request/to-master-remotes/fork-branches/pr1))
+
 Then a ACS committer does the merge of the pull request branch into his local master branch (local master is a local copy of upstream/master).
 
 After the merge is completed and pushed to upstream, the remotes and respective branches look like this:
 
 [[/images/scenario/pull-request/to-master/upstream-master-final.png]]
+
+([Final upstream/master](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/commits/scenario/pull-request/to-master-remotes/upstream-branches/master-after-merge))
 
 The final result of this scenario are both master branches in upstream and origin containing the exact same commits from the pr branch in the fork remote. By exact we mean the commits have the same hashes. In addition there should also be an extra merge commit that complies with the above described format.
