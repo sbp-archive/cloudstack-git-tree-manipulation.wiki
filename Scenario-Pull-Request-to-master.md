@@ -7,7 +7,7 @@ Merge pull request #{pr number} from @{user name of pr author}
 
 {pr title}
 
-* pr/{pr number}
+* pr/{pr number}:
   {list of commit messages}
 
 Signed-off-by: {name and email of ACS committer that merges the pr}
