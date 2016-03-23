@@ -37,7 +37,7 @@ Before the pull request is merged, the remotes and respective branches look like
 ([Pull Request](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/pull/3))
 ([Pull request branch](https://github.com/schubergphilis/cloudstack-git-tree-manipulation/commits/scenario/pull-request/to-previous-release-remotes/fork-branches/pr3))
 
-Then a ACS committer does the merge of the pull request branch into his local master branch (local master is a local copy of upstream/master).
+Then a ACS committer merges the pull request branch into his local previous-release branch (local previous-release is a local copy of upstream/previous-release).
 
 After the merge is completed and pushed to previous-release on upstream, the remotes and respective branches look like this:
 
